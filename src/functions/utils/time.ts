@@ -1,13 +1,17 @@
 import 'dayjs/locale/en'
 import 'dayjs/locale/ru'
 import dayjs from 'dayjs'
-import duration from 'dayjs/plugin/duration'
 import localizedFormat from 'dayjs/plugin/localizedFormat'
 import relativeTime from 'dayjs/plugin/relativeTime'
 
 dayjs.extend(relativeTime)
 dayjs.extend(localizedFormat)
-dayjs.extend(duration)
+
+const durationFormatter = new Intl.DurationFormat('en', {
+    style: 'digital',
+    hours: '2-digit',
+    hoursDisplay: 'always',
+})
 
 export function getTimeAgo(date: Date, language: string, withoutSuffix = false): string {
     return dayjs(date).locale(language).from(dayjs(), withoutSuffix)
@@ -25,5 +29,9 @@ export function getTimeRange(start: Date, end: Date, language: string): string {
 }
 
 export function getTime(ms: number): string {
-    return dayjs.duration(ms).format('HH:mm:ss')
+    const totalSeconds = Math.trunc(ms / 1000)
+    const hours = Math.trunc(totalSeconds / 3600)
+    const minutes = Math.trunc((totalSeconds % 3600) / 60)
+    const seconds = totalSeconds % 60
+    return durationFormatter.format({ hours, minutes, seconds })
 }
