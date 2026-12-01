@@ -36,7 +36,6 @@
 
     --scrollbar-track: gray;
     --scrollbar-thumb: rgb(66, 66, 66);
-    --scrollbar-thumb-hover: rgb(50, 50, 50);
 
     --spinner-color: #fff;
     --modal-border: #fff;
@@ -80,7 +79,6 @@
 
     --scrollbar-track: #e0e0e0;
     --scrollbar-thumb: #b0b0b0;
-    --scrollbar-thumb-hover: #909090;
 
     --spinner-color: #333;
     --modal-border: #999;

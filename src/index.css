@@ -11,6 +11,8 @@
     margin: 0;
     padding: 0;
     font-family: 'Work Sans', 'Helvetica Neue', 'Helvetica', Helvetica, Arial, sans-serif;
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+    scrollbar-width: thin;
 }
 
 *:focus {
@@ -30,25 +32,6 @@ main {
 
 table {
     border-spacing: 0;
-}
-
-::-webkit-scrollbar {
-    width: 0.4em;
-}
-
-/* Track */
-::-webkit-scrollbar-track {
-    background: var(--scrollbar-track);
-}
-
-/* Handle */
-::-webkit-scrollbar-thumb {
-    background: var(--scrollbar-thumb);
-}
-
-/* Handle on hover */
-::-webkit-scrollbar-thumb:hover {
-    background: var(--scrollbar-thumb-hover);
 }
 
 input[type='checkbox'],
