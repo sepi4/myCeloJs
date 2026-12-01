@@ -6,5 +6,6 @@
     "semi": false,
     "singleQuote": true,
     "sortPackageJson": false,
-    "sortImports": true
+    "sortImports": true,
+    "ignorePatterns": [".agents/skills/modern-web-guidance/", "skills-lock.json"]
 }
