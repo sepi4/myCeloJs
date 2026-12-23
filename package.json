@@ -50,20 +50,20 @@
         "*.{js,json,css}": "oxfmt --no-error-on-unmatched-pattern"
     },
     "devDependencies": {
-        "@playwright/test": "^1.66.0",
+        "@playwright/test": "^1.66.1",
         "@types/node": "^26.6.12",
         "@types/react": "^19.3.4",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.1",
         "@vitest/coverage-v8": "^5.1.2",
-        "electron": "45.7.0",
+        "electron": "45.8.2",
         "electron-builder": "^26.18.0",
         "electron-vite": "^6.0.0",
         "husky": "^9.1.7",
         "lint-staged": "^17.7.0",
         "oxfmt": "^0.83.0",
         "oxlint": "^1.98.0",
-        "typescript": "^7.0.2",
+        "typescript": "^7.1.2",
         "vite": "^8.4.4",
         "vitest": "^5.1.0"
     }
